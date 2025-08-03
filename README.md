@@ -17,14 +17,4 @@ Both PCs must be connected to the same network.
 -> Click "Receive" on the receiver's PC.
 ```
 
-## Screenshots:
-
-### macOS
-![](https://raw.github.com/rohit25-1/AirDrop-For-Windows/master/Screenshots/ss_mac.png)
-
-
-### Architecture
-![](https://raw.github.com/rohit25-1/AirDrop-For-Windows/master/Screenshots/architecture.png)
-
-
 ## PLEASE REPORT IF YOU ENCOUNTER ANY BUGS
